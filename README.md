@@ -94,3 +94,10 @@ KupaDetection/
 ## Geliştirici
 
 Bu proje, bilgisayarlı görü ve derin öğrenme alanlarında kişisel gelişim amacıyla geliştirilmiştir.
+
+
+## Modelin Tespit Örneği
+
+Modelimiz test görselindeki kupayı başarıyla tespit etmiştir.
+
+![Kupa Tespit Sonucu](sonuclar/kupa_tespiti.jpg)
