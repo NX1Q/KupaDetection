@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+runs/
+*.pyc
+
+dataset/train/
+dataset/train_split/
+dataset/valid/
+dataset/test/
